@@ -1,0 +1,74 @@
+from v3 import *
+for code,pair in v3.items():
+ rows.append([path(code)])
+ texts.append(pair)
+import csv,hashlib,struct
+sheet=json.load(open(root/'sheet.json'))
+assets={};done={};same={};memo={};records=[];pics={}
+def img(data):
+ key=hashlib.sha256(data).hexdigest()
+ if key not in assets:
+  assets[key]='im'+str(len(assets))
+  pics[assets[key]]='data:image/png;base64,'+base64.b64encode(data).decode()
+ return assets[key]
+for j,(k,*_) in enumerate(rows):
+ src=z.read(k);dst=(root/'zh'/k).read_bytes()
+ ja,zh=texts[j]
+ assert memo.setdefault(ja.replace('|',''),zh.replace('|','').replace(' ',''))==zh.replace('|','').replace(' ',''),k
+ assert same.setdefault(src,k)==k or done[same[src]][0]==dst
+ assert len(ja.split('|'))==len(zh.split('|'))
+ assert not re.search('[ぁ-ヿ]',zh)
+ done[k]=(dst,ja,zh,'第三批' if j>=131 else '重做' if j<85 else '新增','')
+assert len(done)==131+len(v3)
+for k in z.namelist():
+ if k.endswith('.png') and k not in done and (v:=same.get(z.read(k))):
+  done[k]=(*done[v][:3],'第三批复用' if done[v][3]=='第三批' else '复用',v)
+  f=root/'zh'/k;f.parent.mkdir(exist_ok=True,parents=True);f.write_bytes(done[k][0])
+items=[]
+with zipfile.ZipFile('jubeat-zh-v3.zip','w',zipfile.ZIP_DEFLATED) as out:
+ for k in list(done)+[k for k in z.namelist() if not k.endswith('/') and k not in done]:
+  src=z.read(k);idx,oldja,oldzh=sheet[k];w=ht=''
+  if k.endswith('.png'):
+   w,ht=struct.unpack('>II',src[16:24]);a=img(src);targets=[]
+   if k in done:
+    dst,ja,zh,status,parent=done[k]
+    im=load(dst)
+    assert im.size==(w,ht) and src!=dst and im.getextrema()[3][0]==load(src).getextrema()[3][0], k
+    assert np.array(im)[:,:,3].max()>200
+    def edges(t):
+     a=np.array(t)[:,:,3];return np.concatenate([a[0],a[-1],a[:,0],a[:,-1]]).astype(int)
+    assert np.all((edges(im)<128)|(edges(im)<=edges(load(src))+5)),k
+    targets=[['内置汉化',img(dst)]]
+    out.writestr(k,dst)
+   else:
+    ja=oldja or '';zh='';parent=''
+    status='待核对（原表 /）' if oldzh=='/' else '有参考译文' if oldzh else '待检查'
+   items.append([k,idx,ja.replace('|',' '),zh.replace('|',' ') if zh else (oldzh if oldzh!='/' else '') or '',[['原版资源',a]],targets])
+  else:status='格式元数据';ja=zh=parent=''
+  records.append([idx,k,w,ht,status,ja,zh,oldzh,parent,hashlib.sha256(src).hexdigest()])
+with open('jubeat-inventory-v3.csv','w',encoding='utf-8-sig',newline='') as f:
+ wr=csv.writer(f);wr.writerow(['原表行号','相对路径','宽','高','状态','原文（| 换行）','统一译文（| 换行）','原表参考','复用来源','原文件 SHA256']);wr.writerows(sorted(records))
+assert len(items)==3632 and len(records)==3762
+with zipfile.ZipFile('jubeat-zh-v3.zip') as f:
+ assert not f.testzip() and set(f.namelist())==set(done)
+ for k in f.namelist():assert f.read(k)==(root/'zh'/k).read_bytes()
+assert all(done[k][0]==old.read(k) for k in old.namelist())
+with zipfile.ZipFile('jubeat-delta-v3.zip','w',zipfile.ZIP_DEFLATED) as delta:
+ for k in done:
+  if k not in old.namelist():delta.writestr(k,done[k][0])
+with zipfile.ZipFile('jubeat-delta-v3.zip') as delta:
+ assert not delta.testzip() and len(delta.namelist())==len(done)-len(old.namelist())
+items.sort(key=lambda x:(not (x[0] in done and done[x[0]][3].startswith('第三批')),not bool(x[5])))
+example=dict(rows=items,table='jubeat-inventory-v3.csv',sources=[['原版资源','d3.zip',len(items)],['内置汉化','jubeat-zh-v3.zip',len(done)]])
+out=h
+for name,value in [('draft',{k:d[3] for k,d in done.items()}),('example',example),('pics',pics)]:
+ out=re.sub('const '+name+'=.*;',lambda m:'const '+name+'='+json.dumps(value,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')+';',out,count=1)
+out=out.replace('新增 35 张','第三批 · 全资源对照').replace('待汉化 <span>','待检查 <span>').replace('日文原版','原版资源').replace("location.protocol==='file:'&&await readScript('status')",'false').replace("'内置样图'","'离线对照'").replace('||syncOn));','||syncOn||!local));')
+out=out.replace("card_entry:'刷卡与注册'","smc_mm_hierarchy:'选曲导航',panel:'操作按键',jukebox:'玩法演示',card_entry_text_as:'刷卡与注册 · AS',card_entry:'刷卡与注册 · JA'").replace('本批译稿','处理方式').replace('表格原文','日文原文').replace("'<div class=\"sheet\"><span>表格译文</span>'+esc(x.g)","'<div class=\"sheet\"><span>'+(draft[x.k]?'统一译文':'原表参考')+'</span>'+esc(x.g)")
+out=out.replace('表格按 A 列路径关联 F、G 列。保存 Excel 会更新文字，导出 PNG 后才会更新图片。双击 Start-50.cmd 可开启工程同步。单独打开 HTML 时可连接含 av、avby 等子目录的汉化文件夹。','已内置原包全部 PNG。待检查包括图标、空白占位和无须翻译的资源。连接目录后仅对照该目录的 PNG，断开即可恢复。搜索“第三批”“重做”“新增”或“复用”可筛选对应批次。').replace('，或运行 Start-50.cmd','').replace('搜索资源编号、译文或行号','搜索编号、译文、批次或行号').replace('名字','名字')
+out=out.replace('同步开启时每 2 秒检查一次。按相对路径配对，重名时默认采用修改时间较新的贴图。压缩包使用包内时间。删除某个副本时，会显示其他来源的同名文件。','连接本地汉化目录后，每 2 秒按相对路径检查 PNG 变化。').replace('本次更新','目录更新')
+out=out.replace("esc(x.id+'-'+l)","esc(x.k.split('/').pop().replace(/\\.png$/i,''))")
+out=out.replace('size=30','size=24').replace('编号、译文、批次或行号','编号、译文或“第三批”')
+Path('jubeat-v3.html').write_text(out,encoding='utf8')
+print(len(done),len(same),len(pics),collections.Counter(r[4] for r in records))
+

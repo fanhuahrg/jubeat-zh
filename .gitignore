@@ -1,0 +1,29 @@
+# 本机资源、发布包和对照页
+/*.zip
+/*.html
+/*.xlsx
+/jubeat-inventory*.csv
+/d3-简体中文/
+/繁水屋宣传片/
+# 排版输出和工作副本
+*.png
+*.jpg
+__pycache__/
+*.py[cod]
+/unified/backup/
+/unified/zh/
+/unified/book5/*
+!/unified/book5/*.mjs
+/unified/stats.txt
+/unified/*-paths.tsv
+/unified/v5.json
+/unified/sheet-current.json
+/batch03/all/
+/batch03/zh/
+.env
+.env.*
+_secrets/
+_keys/
+.venv/
+node_modules/
+/batch03/data.json

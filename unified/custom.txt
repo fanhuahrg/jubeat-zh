@@ -1,0 +1,41 @@
+def custom(im,n,lines):
+ a=np.array(im)
+ if n==115:
+  for y in range(10,25):
+   side=a[y,15].copy()
+   side[0]=max(0,int(side[2])-39);side[1]=int(side[2])-8
+   a[y,15:65]=side
+  out=Image.fromarray(a)
+  m=layer(im.size,lines[0],11,40,17.5,52,630)
+  paint(out,m.filter(ImageFilter.GaussianBlur(1.15)),(134,233,50),.67);paint(out,m,(224,255,117))
+ if n==208:
+  a[:,0:89]=0;a[9:23,96:130]=[0,0,0,255]
+  out=Image.fromarray(a)
+  for x,w,s in zip([54,115],[54,32],lines):paint(out,layer(im.size,s,9,x,15.5,w,570),(255,248,239))
+ if n==251:
+  a[32:75,24:136]=a[32:75,20:21]
+  out=Image.fromarray(a)
+  for j,s in enumerate(lines):paint(out,layer(im.size,s,12,80,48+16*j,102,610))
+ if n in (252,254):
+  a[23:110,14:116]=a[23:110,12:13]
+  out=Image.fromarray(a)
+  for j,s in enumerate(lines):
+   if j<2:
+    b=layer(im.size,s,13,65,35+j*16,94,610)
+    paint(out,b.filter(ImageFilter.MaxFilter(5)).filter(ImageFilter.GaussianBlur(.5)))
+    paint(out,b,(26,26,26))
+   else:paint(out,layer(im.size,s,10,65,(76 if n==252 else 81)+(j-2)*13,98,575))
+ if n==256:
+  # Recreate the gradient only inside the caption area. Keep the chevron.
+  for y in range(38,125):
+   for x in range(29,157):
+    w=(y-37)/88
+    base=a[37,x]*(1-w)+a[125,x]*w
+    if x<36:base=base*(x-29)/7+a[y,x]*(36-x)/7
+    a[y,x]=np.uint8(base+.5)
+  out=Image.fromarray(a)
+  for j,s in enumerate(lines):
+   m=layer(im.size,s,15 if j!=1 else 14,89,60+20*j,110,485)
+   paint(out,m.filter(ImageFilter.GaussianBlur(4.5)),(0,195,198),1.35)
+   light(out,m,(0,201,211),1.2,1.45)
+ return out
