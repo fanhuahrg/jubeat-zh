@@ -1,0 +1,113 @@
+{
+  "format": "jubeat-review-v6/1",
+  "records": [
+    {
+      "row": 326,
+      "path": "av/tex_l44av_emblem/EMB_T0017.png",
+      "sourceSha256": "35018240670f946e341d22185750a820c250082c9960c080a94c694d6d2f2f4d",
+      "translationSha256": "9c20809120e102c59b4883a2c7f58396eb208a166f759cf64ac7293f3983096c",
+      "currentTranslation": "概率提升的 EMBLEM",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 397,
+      "path": "av/tex_l44av_emblem_text_ja/EMB_T0017_JA.png",
+      "sourceSha256": "35018240670f946e341d22185750a820c250082c9960c080a94c694d6d2f2f4d",
+      "translationSha256": "9c20809120e102c59b4883a2c7f58396eb208a166f759cf64ac7293f3983096c",
+      "currentTranslation": "概率提升的 EMBLEM",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 595,
+      "path": "av/tex_l44av_jukebox_text_ja/JBX_T0101_JA.png",
+      "sourceSha256": "0a898c528975f9ef6574cc8b87cea7302a54bbbea553ee3dc9d1e2c6fc2416a9",
+      "translationSha256": "e30e8b52511b54080cf973d749c469bb5206f7cc700243117d1b73a34e1f166e",
+      "currentTranslation": "乐动魔方",
+      "suggestion": "",
+      "note": "光晕有瑕疵"
+    },
+    {
+      "row": 602,
+      "path": "av/tex_l44av_jukebox_text_ja/JBX_T0700_JA.png",
+      "sourceSha256": "cfb206336036914d9ce97936de01a3637384dba976115965c00ef4dd9d2702cf",
+      "translationSha256": "1b0e92aab8d8ef5d468d24b0e406dc0e2c86ff88a71d9e2f415a91b2ef4ea0e5",
+      "currentTranslation": "和大家一起玩 jubeat 吧！",
+      "suggestion": "",
+      "note": "光晕有瑕疵"
+    },
+    {
+      "row": 1460,
+      "path": "av/tex_l44av_panel_ja/PNL_T5200_JA.png",
+      "sourceSha256": "3916af9cee5c6903d9f27f0e7f51f0546483725bde4311f0e81aa8a814378f90",
+      "translationSha256": "b3c6c0cd00e6edd55a65c5bfeb6f778d34616f3c79dad1fce588457c37d16a7b",
+      "currentTranslation": "设置",
+      "suggestion": "",
+      "note": "设置改成深色的"
+    },
+    {
+      "row": 2218,
+      "path": "av/tex_l44av_smc_mm_text_ja/SMM_T0519_JA.png",
+      "sourceSha256": "e37a7966edcdf646b603400647dd76338b3020e117a6b82d6fdcb776bf3bf82a",
+      "translationSha256": "b33ba94898a3c1e147294720f20e9165464d72d9b0ec478a55e0c132649d00ea",
+      "currentTranslation": "社交\n音乐",
+      "suggestion": "",
+      "note": "背景错误"
+    },
+    {
+      "row": 2222,
+      "path": "av/tex_l44av_smc_mm_text_ja/SMM_T0710_JA.png",
+      "sourceSha256": "f73af0452084f2818f318d6b1292047d172fac54396418dc202bba6b88599059",
+      "translationSha256": "99238f6da7bec9936306dfeca196c8b26c49d31bf12fe7a78f1fd9f57157e50c",
+      "currentTranslation": "尚未游玩",
+      "suggestion": "",
+      "note": "背景有瑕疵"
+    },
+    {
+      "row": 3277,
+      "path": "avby/tex_l44avby_card_entry_text_as/ETY_T7528_AS.png",
+      "sourceSha256": "35a53533d26a1434119b8bef9de1f0844888be24d31cd5d520d80abe57516ef5",
+      "translationSha256": "4a0b4cfa538bc82040cf99513f4cfda4553f053d2427843dd24e95bb362c1ef9",
+      "currentTranslation": "使用 PASELI\n更容易积攒\njbox 点数！",
+      "suggestion": "",
+      "note": "光晕有瑕疵"
+    },
+    {
+      "row": 3305,
+      "path": "avby/tex_l44avby_card_entry_text_ja/ETY_T1002_JA.png",
+      "sourceSha256": "11981019dcc7a2810fd578508fae75e5bd667e9ed6dd86dbe1d2391f888acab7",
+      "translationSha256": "440ce7ea9fc2bd929d809c3c20471f1091b06f2407862d94e1a481a47c766c08",
+      "currentTranslation": "请将 e-amusement pass\n靠近读卡区。",
+      "suggestion": "",
+      "note": "有瑕疵"
+    },
+    {
+      "row": 3352,
+      "path": "avby/tex_l44avby_card_entry_text_ja/ETY_T5013_JA.png",
+      "sourceSha256": "6544fcb65ce58b1252422a7e830ef9bbf0b4b958c44f7eee3ed67b90fc6073ce",
+      "translationSha256": "aafa5ebc7d0bb5a0236cb5b3b73d7ae390e6637f3a21c8830babaaf01b8abefb",
+      "currentTranslation": "换手机前\n请记下！",
+      "suggestion": "",
+      "note": "右侧有多出来的三个点"
+    },
+    {
+      "row": 3375,
+      "path": "avby/tex_l44avby_card_entry_text_ja/ETY_T7528_JA.png",
+      "sourceSha256": "35a53533d26a1434119b8bef9de1f0844888be24d31cd5d520d80abe57516ef5",
+      "translationSha256": "4a0b4cfa538bc82040cf99513f4cfda4553f053d2427843dd24e95bb362c1ef9",
+      "currentTranslation": "使用 PASELI\n更容易积攒\njbox 点数！",
+      "suggestion": "",
+      "note": "光晕有瑕疵"
+    },
+    {
+      "row": 3467,
+      "path": "avby/tex_l44avby_demo/DMO_T7100_JA.png",
+      "sourceSha256": "0f2451be3e6db67c892ca275f1dec09a6050b3ac0a702e6cc6db404df62c7a56",
+      "translationSha256": "2ed617282bbfc80805cd27086968dedcc9052418567ebe272a56e58726613416",
+      "currentTranslation": "正在开放的\n限时 jbox",
+      "suggestion": "",
+      "note": "光晕有瑕疵"
+    }
+  ]
+}

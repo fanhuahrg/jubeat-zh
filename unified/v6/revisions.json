@@ -1,0 +1,797 @@
+{
+  "format": "jubeat-review-v5/1",
+  "records": [
+    {
+      "row": 203,
+      "path": "av/tex_l44av_all_tune_result/ATR_TAB_EX.png",
+      "sourceSha256": "80102c8368aa3999250e2702fd260ae930b0cfd3b224be7e86e4548d8799aa98",
+      "translationSha256": "0be15883a3be5bc4855a713239019cda84e7e9560f9f67aa570967bcfdcb9b24",
+      "currentTranslation": "切换选项卡",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 264,
+      "path": "av/tex_l44av_emblem/EMB_PMT_T2200.png",
+      "sourceSha256": "0aff108f2c39a9bc5a743c7e816c207f88fdb349976cbeae091c54dee0b20f49",
+      "translationSha256": "bc06567bae936defc5cefe3d9aa3d905fc178b114b112ce1ff9b6727520ad453",
+      "currentTranslation": "日元",
+      "suggestion": "元",
+      "note": ""
+    },
+    {
+      "row": 275,
+      "path": "av/tex_l44av_emblem/EMB_PNL_SELECTION.png",
+      "sourceSha256": "3df24a853489b75bd1856a5178a0a34d30cf14b66e12eea3a8764e14cce01016",
+      "translationSha256": "e6e2b21c0b59c555e8642bc169688a7425a38f0aeefdbba8bd80bebb3ea59587",
+      "currentTranslation": "六出花",
+      "suggestion": "",
+      "note": "图片错误"
+    },
+    {
+      "row": 326,
+      "path": "av/tex_l44av_emblem/EMB_T0017.png",
+      "sourceSha256": "35018240670f946e341d22185750a820c250082c9960c080a94c694d6d2f2f4d",
+      "translationSha256": "c1d760f4562bfafd0e2f6706618e16cd46d99056a2504f801f2f04433dbe40b3",
+      "currentTranslation": "概率提升的 EMBLEM",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 330,
+      "path": "av/tex_l44av_emblem/EMB_T0021.png",
+      "sourceSha256": "bfbc4430999ab17b4e70df8be414a6d3c72aac1b0f3a7bce82eb745242c45722",
+      "translationSha256": "dc4a7f55dbdaf1b072992cb60394f8e801f4c87dcd6904b296131b3b4fa6b64e",
+      "currentTranslation": "使用条款等",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 334,
+      "path": "av/tex_l44av_emblem/EMB_T0025.png",
+      "sourceSha256": "8c44ac9c369485cc53955ba4cb7913047e16cd575914957a3045ae079a100dcd",
+      "translationSha256": "c02eb41b42fc0534687945efedb747c2d237ead13c0ed68871df509ac8433054",
+      "currentTranslation": "EMBLEM 出现概率",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 382,
+      "path": "av/tex_l44av_emblem_text_ja/EMB_T0001_JA.png",
+      "sourceSha256": "74f934fd499df4d9a3247164046588c820a45977a0b1ab24b4b310d0485a7637",
+      "translationSha256": "9801fe21951a3899e200f41925b466d318de2a13d008c7c1ba3541aab13e4b7f",
+      "currentTranslation": "EMBLEM 是什么\n代表你的专属标志\n组合不同部件，打造自己的原创 EMBLEM 吧！\n开启 jbox 即可获得部件。\n请点击 NEXT 按键。",
+      "suggestion": "",
+      "note": "请点击next左边有一大段空白"
+    },
+    {
+      "row": 384,
+      "path": "av/tex_l44av_emblem_text_ja/EMB_T0003_JA.png",
+      "sourceSha256": "d7535b3fb66fbfbf88d38232315f1577bb7081fb514db1f7f8c2423b9a4c6bd3",
+      "translationSha256": "5343ee44cfa9bf2fc56f46b95ee0363b4483e26b99401542f1b9f0ee0b19f2af",
+      "currentTranslation": "送给你的特别礼物！\n每个 jbox 内含 1 个 EMBLEM 部件。\n游玩 jubeat 积攒 jbox 点数，即可开启。\nNORMAL 和 PREMIUM 可获得的部件稀有度不同。",
+      "suggestion": "",
+      "note": "“送给你的特别礼物！”偏左一些"
+    },
+    {
+      "row": 385,
+      "path": "av/tex_l44av_emblem_text_ja/EMB_T0004_JA.png",
+      "sourceSha256": "2abac2b5f2090662681e096821602ceb778807dfba96cb7b008062f733577b6d",
+      "translationSha256": "ef2448c78835e37d3a0f1ca89c1ed9fe8d9d9cd6b7e6e3defb9e563a39c791d8",
+      "currentTranslation": "本次特别开放 PREMIUM jbox！\n请选择 PREMIUM jbox，然后点击 NEXT 按键。",
+      "suggestion": "",
+      "note": "上下两排居中对齐"
+    },
+    {
+      "row": 390,
+      "path": "av/tex_l44av_emblem_text_ja/EMB_T0009_JA.png",
+      "sourceSha256": "d02b9ba6eac4f30f9e218dde04ad66e3e8a60910f1b8ed8de638ee2f60ee6108",
+      "translationSha256": "d3193caaa7814a6ace85fb8fb1834ec9c8f7e4bcd44a382dc360db17ca73a7e7",
+      "currentTranslation": "你已拥有这个\nEMBLEM 部件。\n改为获得 1 张\njbox 兑换券。",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 397,
+      "path": "av/tex_l44av_emblem_text_ja/EMB_T0017_JA.png",
+      "sourceSha256": "35018240670f946e341d22185750a820c250082c9960c080a94c694d6d2f2f4d",
+      "translationSha256": "c1d760f4562bfafd0e2f6706618e16cd46d99056a2504f801f2f04433dbe40b3",
+      "currentTranslation": "概率提升的 EMBLEM",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 398,
+      "path": "av/tex_l44av_emblem_text_ja/EMB_T0018_JA.png",
+      "sourceSha256": "fcb9ed6a56c66dbf3d68f6338c52ed3ea5b12c2bcdbebf6cf965e1e84868fd6d",
+      "translationSha256": "bfc811805b2b0f06e9416780a6509e08517ad3d4d6c0fecb8957de91fd532e67",
+      "currentTranslation": "要返回 jbox 选择界面，请点击 BACK 按键。",
+      "suggestion": "",
+      "note": "颜色错误"
+    },
+    {
+      "row": 401,
+      "path": "av/tex_l44av_emblem_text_ja/EMB_T0021_JA.png",
+      "sourceSha256": "bfbc4430999ab17b4e70df8be414a6d3c72aac1b0f3a7bce82eb745242c45722",
+      "translationSha256": "dc4a7f55dbdaf1b072992cb60394f8e801f4c87dcd6904b296131b3b4fa6b64e",
+      "currentTranslation": "使用条款等",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 405,
+      "path": "av/tex_l44av_emblem_text_ja/EMB_T0025_JA.png",
+      "sourceSha256": "8c44ac9c369485cc53955ba4cb7913047e16cd575914957a3045ae079a100dcd",
+      "translationSha256": "c02eb41b42fc0534687945efedb747c2d237ead13c0ed68871df509ac8433054",
+      "currentTranslation": "EMBLEM 出现概率",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 436,
+      "path": "av/tex_l44av_get_item/GIM_POP_BD.png",
+      "sourceSha256": "cd7c60f7b982c43126549ebe09bdf199b00d4bb15d1583e9418c3377d43ed34b",
+      "translationSha256": "75a337242fec556d84d81a087e4675218b36720c584442a983cf69fc4f54327a",
+      "currentTranslation": "恭喜！",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 572,
+      "path": "av/tex_l44av_jubility/JBY_TTLJBY_TXT_10.png",
+      "sourceSha256": "e088488d1ff21e90507c1a9e14bc406cd32a80db127b097a37eba8f33a68bba4",
+      "translationSha256": "7b235f02727707c9f025aa23a44c9755c8581ae07c3929b316cca7f4d2d0d389",
+      "currentTranslation": "下一种颜色\n黄绿色",
+      "suggestion": "",
+      "note": "“黄绿色”更大"
+    },
+    {
+      "row": 573,
+      "path": "av/tex_l44av_jubility/JBY_TTLJBY_TXT_11.png",
+      "sourceSha256": "e088488d1ff21e90507c1a9e14bc406cd32a80db127b097a37eba8f33a68bba4",
+      "translationSha256": "7b235f02727707c9f025aa23a44c9755c8581ae07c3929b316cca7f4d2d0d389",
+      "currentTranslation": "下一种颜色\n黄绿色",
+      "suggestion": "",
+      "note": "“黄绿色”更大"
+    },
+    {
+      "row": 574,
+      "path": "av/tex_l44av_jubility/JBY_TTLJBY_TXT_12.png",
+      "sourceSha256": "eef959b3ea95a93a3da3530f645fd713e9fa627e2cb5fd6a3756c6f49e07f5b9",
+      "translationSha256": "151bcd6bcdfd32bd9ec7024f2fdacc319899a73cd8bd4bbc19933a270a54316d",
+      "currentTranslation": "下一种颜色\n绿色",
+      "suggestion": "",
+      "note": "“绿色”更大"
+    },
+    {
+      "row": 575,
+      "path": "av/tex_l44av_jubility/JBY_TTLJBY_TXT_13.png",
+      "sourceSha256": "c5efb5b8c94897dbec5d8f7f05c482096232272ecc6870e60e65a3d8ccad40de",
+      "translationSha256": "c15824b0dceea8305479a4ab6cde93bf4a4ad8ebcec4d53b443dd48d220b94df",
+      "currentTranslation": "下一种颜色\n浅蓝色",
+      "suggestion": "",
+      "note": "“浅蓝色”更大"
+    },
+    {
+      "row": 576,
+      "path": "av/tex_l44av_jubility/JBY_TTLJBY_TXT_14.png",
+      "sourceSha256": "6cd5c7116113445011c87ee10567f16e9f045d30e79b25d8c19a46844effb7a7",
+      "translationSha256": "25abcde2d37ff1ccaaaf59f48f046822bf98eedceeb094497dafa90ac9457b69",
+      "currentTranslation": "下一种颜色\n蓝色",
+      "suggestion": "",
+      "note": "“蓝色”更大"
+    },
+    {
+      "row": 577,
+      "path": "av/tex_l44av_jubility/JBY_TTLJBY_TXT_15.png",
+      "sourceSha256": "46ff6060e5007526e6caef61920273436b4255c497dd0346569960a0613bd8ce",
+      "translationSha256": "d76464f9fcb77d25f3cd03d3e4df17b36d1f90cf6d0ff165405a5b8724fe7025",
+      "currentTranslation": "下一种颜色\n蓝紫色",
+      "suggestion": "",
+      "note": "“蓝紫色”更大"
+    },
+    {
+      "row": 578,
+      "path": "av/tex_l44av_jubility/JBY_TTLJBY_TXT_16.png",
+      "sourceSha256": "e26d2b106dd681a34385cbfb79bb375e1b398b2f9387f1036b95a6a5c108df94",
+      "translationSha256": "6294b9301f06e778664973453075d18e21a5af750636145d3ab4b31191dd1c8b",
+      "currentTranslation": "下一种颜色\n紫色",
+      "suggestion": "",
+      "note": "“紫色”更大"
+    },
+    {
+      "row": 579,
+      "path": "av/tex_l44av_jubility/JBY_TTLJBY_TXT_17.png",
+      "sourceSha256": "194baed84304c55cbe363bf52a47dec2187977578dedb4714f1c003a993c6031",
+      "translationSha256": "beab33caae447f0e04ceebbdddd1cee0b6674883bc48f228a615ec69c7fa2603",
+      "currentTranslation": "下一种颜色\n粉色",
+      "suggestion": "",
+      "note": "“粉色”更大"
+    },
+    {
+      "row": 580,
+      "path": "av/tex_l44av_jubility/JBY_TTLJBY_TXT_18.png",
+      "sourceSha256": "2447e781472dd2fcc705a0032de2aca49b7a9c6c4e58295234fa15dc43e804e9",
+      "translationSha256": "3dff3a13014250f20473afbc8dba22a88afc175d99782048636457556a4390ae",
+      "currentTranslation": "下一种颜色\n橙色",
+      "suggestion": "",
+      "note": "“橙色”更大"
+    },
+    {
+      "row": 581,
+      "path": "av/tex_l44av_jubility/JBY_TTLJBY_TXT_19.png",
+      "sourceSha256": "514dca8b6d96df48d83252c61ec7528554927a1e1957be05a322b633c3eea49b",
+      "translationSha256": "16751e87d5de833c89740b82c4cc9b62aed1aa19a1a705b8aa789d542bbb7e8e",
+      "currentTranslation": "下一种颜色\n金色",
+      "suggestion": "",
+      "note": "“金色”更大"
+    },
+    {
+      "row": 595,
+      "path": "av/tex_l44av_jukebox_text_ja/JBX_T0101_JA.png",
+      "sourceSha256": "0a898c528975f9ef6574cc8b87cea7302a54bbbea553ee3dc9d1e2c6fc2416a9",
+      "translationSha256": "d8c7b9a35ca78249656b740fb16f64f3b415b21c60834e3a21b9de1297cfe560",
+      "currentTranslation": "乐动魔方",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 602,
+      "path": "av/tex_l44av_jukebox_text_ja/JBX_T0700_JA.png",
+      "sourceSha256": "cfb206336036914d9ce97936de01a3637384dba976115965c00ef4dd9d2702cf",
+      "translationSha256": "1d3ed4b4836571c08bf569ecb2bf7862cb0eedc4f7f62d01bb122ab78dce7eac",
+      "currentTranslation": "和大家一起玩 jubeat 吧！",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 704,
+      "path": "av/tex_l44av_light_chat/LTC_PNL_NOTE_1.png",
+      "sourceSha256": "b5e1404785c4ad9500ee34729cd1bdb6bd8eff7c7e68c92f0be29e107075f5c2",
+      "translationSha256": "338851edd806b321b3e7fe4ae2197aa59c2b11632d6265362ea76dc626753b33",
+      "currentTranslation": "轻松聊天",
+      "suggestion": "",
+      "note": "缺少阴影"
+    },
+    {
+      "row": 709,
+      "path": "av/tex_l44av_light_chat/LTC_RESULT_EFF_CONVERT.png",
+      "sourceSha256": "eb34fa3ab1f3ba8b71187f45718c8721105e35babcc92e6c660d07438bedd094",
+      "translationSha256": "6115eeaa79ebc9e93181e85ae96d50d654382e55dad0d2724e1a762383bca254",
+      "currentTranslation": "转换中\n请稍候",
+      "suggestion": "",
+      "note": "上下文字缺失，如果翻译后画面效果不好就不用翻译"
+    },
+    {
+      "row": 721,
+      "path": "av/tex_l44av_light_chat/LTC_RESULT_TEXT1.png",
+      "sourceSha256": "7006bcdfbbacbd39ce6abd5613e34c5271de6e24f093991d8c78ced741747151",
+      "translationSha256": "65212adb57147dd34713fffdf6e47db891bf708eafe471ffab65e980d306848b",
+      "currentTranslation": "转换完成",
+      "suggestion": "",
+      "note": "光晕和阴影缺失"
+    },
+    {
+      "row": 722,
+      "path": "av/tex_l44av_light_chat/LTC_SELECT_TEXT0.png",
+      "sourceSha256": "f85719ced5ce9f0cb636721785518cf4a48ddba17d258ac13cfe55530587dd4b",
+      "translationSha256": "2b459000b21b4009abc49804dee4a2013d6824acb97e9846fed6f5f1eba37a24",
+      "currentTranslation": "要继续哪段对话？  请选择一项，然后点击 NEXT 按键。",
+      "suggestion": "",
+      "note": "阴影缺失"
+    },
+    {
+      "row": 858,
+      "path": "av/tex_l44av_light_chat_0113/LTC_0113_CHARA_NAME.png",
+      "sourceSha256": "78978de0f2018a49e2443c97417c82dd755a159196cf05b9d686326d6e1d8c91",
+      "translationSha256": "fdaae3bef231f463e253b21b25b2ead7843b4b3edd5d28d78f7cfb57bd572c04",
+      "currentTranslation": "尼格尼格",
+      "suggestion": "",
+      "note": "光晕缺失"
+    },
+    {
+      "row": 898,
+      "path": "av/tex_l44av_light_chat_0401/LTC_0401_CHARA_NAME.png",
+      "sourceSha256": "0ef59cc3a79ad1de6712cd8bd8538bb64a30ab09ca3eaee4b74e09dce0542686",
+      "translationSha256": "8a842cb831e3d9731bb999037a1d34c4c2023d99d785a67a0f02bf9501093d36",
+      "currentTranslation": "鲍勃",
+      "suggestion": "",
+      "note": "光晕缺失"
+    },
+    {
+      "row": 1048,
+      "path": "av/tex_l44av_light_chat_1303/LTC_1303_CHARA_NAME.png",
+      "sourceSha256": "aabdf55c05b2dd1fb43ea809a0a4226a0deadea34963a2f16a259fd809252f0c",
+      "translationSha256": "a5effe15d94c00f0565f2d39efb318b03d8c56683b358c8d602a74a14226a842",
+      "currentTranslation": "咻咻",
+      "suggestion": "",
+      "note": "光晕缺失"
+    },
+    {
+      "row": 1345,
+      "path": "av/tex_l44av_local_matching_select/LMS_ICON_01.png",
+      "sourceSha256": "476d21508fcfec511387ee6665aefcdc13590563799eaf727c831baf58cc4eae",
+      "translationSha256": "02cdf95d1637abdca729d473e56f617d483a8c674e701f27254635a53c32c67e",
+      "currentTranslation": "店内匹配",
+      "suggestion": "",
+      "note": "阴影缺失"
+    },
+    {
+      "row": 1415,
+      "path": "av/tex_l44av_navi/NVI_T0113.png",
+      "sourceSha256": "d0730af241c4dfbd7480c6066e39640f769f3348a5882f1f66ab109bbc60c140",
+      "translationSha256": "c433170b3afba6606afbf59969becf5ede8d65a4394f8896b4075fd9c7eecd39",
+      "currentTranslation": "流行音乐",
+      "suggestion": "",
+      "note": "文字后的背景和原图对比有瑕疵"
+    },
+    {
+      "row": 1416,
+      "path": "av/tex_l44av_navi/NVI_T0114.png",
+      "sourceSha256": "cd0f64324fca45a13bb74be039f4f2fcbd3499f8fd4f1965a1f94c1d920fb7ee",
+      "translationSha256": "97edaff801e8c2e1c79400f9fb83c0c9a6d36ccc641d34283faf4d9166d9f608",
+      "currentTranslation": "动漫音乐",
+      "suggestion": "",
+      "note": "文字后的背景和原图对比有瑕疵"
+    },
+    {
+      "row": 1417,
+      "path": "av/tex_l44av_navi/NVI_T0115.png",
+      "sourceSha256": "25c7b8ce7e22b61162c0b141c767804cebfa4dbb3086798985bb566b32a09c53",
+      "translationSha256": "975c1558bef720a9fd5739afaf72c471f2e931747a2024331f81e3872db7c7d5",
+      "currentTranslation": "社交\n音乐",
+      "suggestion": "",
+      "note": "文字后的背景和原图对比有瑕疵"
+    },
+    {
+      "row": 1442,
+      "path": "av/tex_l44av_panel_ja/PNL_T1000_JA.png",
+      "sourceSha256": "fc220eab17f96d7072f1a55d1f0bf9b5afba8baeb86b579c65c1a7ffa116b093",
+      "translationSha256": "98e8731e88b17285a3b24cd7b2e016759bb6d5ac1357ddc30f17a574550414dc",
+      "currentTranslation": "开始！",
+      "suggestion": "",
+      "note": "光晕缺失"
+    },
+    {
+      "row": 1445,
+      "path": "av/tex_l44av_panel_ja/PNL_T1003_JA.png",
+      "sourceSha256": "5eb96e20587c7d7943171d4fee895d5fa00cecdfa8486c8e5fc8eb676e718c32",
+      "translationSha256": "470d5c59a4c0e98b707ac2078d727d9639e68c31d9fdfdf68932e2a176796ef2",
+      "currentTranslation": "取消",
+      "suggestion": "",
+      "note": "光晕缺失"
+    },
+    {
+      "row": 1453,
+      "path": "av/tex_l44av_panel_ja/PNL_T5000_JA.png",
+      "sourceSha256": "3f23a00f4dbbcd8066161c43d496969dbcbf01d99509c98f9cd668199c40287f",
+      "translationSha256": "90fb18b6752b9b3f49c0e4e93901f3a02c11c4f7f9d3a0b357263de3a94e4a97",
+      "currentTranslation": "返回",
+      "suggestion": "",
+      "note": "可读性差"
+    },
+    {
+      "row": 1454,
+      "path": "av/tex_l44av_panel_ja/PNL_T5001_JA.png",
+      "sourceSha256": "4dd2a1a9566d0dbc62c77271d99794edd3ea8cee42ce3228b322767c08f24477",
+      "translationSha256": "36ca068fa2b3ac8872d77797e9a01ded32f3932ef11caa621f08e54a35ee4970",
+      "currentTranslation": "取消",
+      "suggestion": "",
+      "note": "可读性差"
+    },
+    {
+      "row": 1455,
+      "path": "av/tex_l44av_panel_ja/PNL_T5002_JA.png",
+      "sourceSha256": "233402800caf9a7108c9085dea175bfb93194cbcd331bc74910ec7fa0311638e",
+      "translationSha256": "50b2a7c83683a79ddc5a2fd688782d05e4c7422dec8d358e43cce14eb0ac7074",
+      "currentTranslation": "跳过",
+      "suggestion": "",
+      "note": "可读性差"
+    },
+    {
+      "row": 1460,
+      "path": "av/tex_l44av_panel_ja/PNL_T5200_JA.png",
+      "sourceSha256": "3916af9cee5c6903d9f27f0e7f51f0546483725bde4311f0e81aa8a814378f90",
+      "translationSha256": "d1859b60d16de132e20021df7c5088fdb8148df64805740b13573f3778311da3",
+      "currentTranslation": "设置",
+      "suggestion": "",
+      "note": "可读性差"
+    },
+    {
+      "row": 1463,
+      "path": "av/tex_l44av_panel_ja/PNL_T7000_JA.png",
+      "sourceSha256": "e4efea2a8525c852316877deca27317b972364765d8be81d20fd244f25ec85e8",
+      "translationSha256": "352b211fd9840bcb6eac80b78f3680ffebf9bb56ca945194c2b332457f2fce79",
+      "currentTranslation": "开始！",
+      "suggestion": "",
+      "note": "光晕缺失"
+    },
+    {
+      "row": 1479,
+      "path": "av/tex_l44av_password_matching/PWM_ICON_01.png",
+      "sourceSha256": "82c77a2a440d5b1622cda457458ab8628a30b8f26d5119d585bb162538bd0ac0",
+      "translationSha256": "7d777e8b21f54a844746b6f7ac842e1bd28ea2998ac25a6b5e4fa2b959c7e1dd",
+      "currentTranslation": "密码匹配",
+      "suggestion": "",
+      "note": "阴影缺失"
+    },
+    {
+      "row": 1510,
+      "path": "av/tex_l44av_player_information_ja/PIF_T0015_JA.png",
+      "sourceSha256": "3d11b05d0445a74341470d1b2bb85be2e5d727d0acd52c6b22386d92964fe27c",
+      "translationSha256": "347770fa098db3821eae632b3579c21e770417dd3058546879cb49191479a79a",
+      "currentTranslation": "点击 NEXT 按键，开始 1 人游戏。",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 1511,
+      "path": "av/tex_l44av_player_information_ja/PIF_T0016_JA.png",
+      "sourceSha256": "cf28fe756c1e5e5a4dcce1e09cc3aa6e109d425023e489a505c93bb808eabf04",
+      "translationSha256": "bff557e638d4c600a47b217a038ad17c6654a0ce8929046a4b84b032662af5cc",
+      "currentTranslation": "点击 NEXT 按键，开始 2 人游戏。",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 1512,
+      "path": "av/tex_l44av_player_information_ja/PIF_T0017_JA.png",
+      "sourceSha256": "9ea78847ce8a6874d948929361f8bbe76cc0e011d8a4ea71efe218d4245ef775",
+      "translationSha256": "bb0ec70e3d428a60b8c932625eab92bd9dc040fb8007359990adb8144c671408",
+      "currentTranslation": "点击 NEXT 按键，开始 3 人游戏。",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 1513,
+      "path": "av/tex_l44av_player_information_ja/PIF_T0018_JA.png",
+      "sourceSha256": "c5cb74fb3127a88294f94599c9a17dfe16f8b8678216d7a2cf05e45971b5ea1d",
+      "translationSha256": "5a5aa3b8f1197139e61fbb01babc9051269d96c7ff5037668b74797a4de7307f",
+      "currentTranslation": "点击 NEXT 按键，开始 4 人游戏。",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 1529,
+      "path": "av/tex_l44av_player_information_ja/PIF_T0200_JA.png",
+      "sourceSha256": "8aef764eb6252f5b8a1e786dc8fafab191b00682f49c4188e52083fe84118d7f",
+      "translationSha256": "4f3c5c1bf974bb21d57fc06ca04e4e28a4d6a23001df9f1d5de05ccdfff716f8",
+      "currentTranslation": "感谢传导",
+      "suggestion": "",
+      "note": "光晕有瑕疵"
+    },
+    {
+      "row": 1534,
+      "path": "av/tex_l44av_recommend/RCM_BOARD.png",
+      "sourceSha256": "25bc08199794c8da95400b4efb701f4d9be4e53be3e8b509f9d5298eb8959aab",
+      "translationSha256": "a0dc54d5567f6af35f862d36c0c89f2fdcd6c32695c8b09a68790a549461657b",
+      "currentTranslation": "推荐乐曲",
+      "suggestion": "",
+      "note": "光晕缺失"
+    },
+    {
+      "row": 1643,
+      "path": "av/tex_l44av_result_panel/RPL_TB_BD.png",
+      "sourceSha256": "44b2218ea97f97c88f3a612a5200ed0504c045c20e65c30a10f328455b09f1b8",
+      "translationSha256": "2b3260ba45917cef6c0332d2d213029adea90cd4971a41e8cb94b54f97a4d630",
+      "currentTranslation": "获得还差",
+      "suggestion": "",
+      "note": "没翻译完"
+    },
+    {
+      "row": 1668,
+      "path": "av/tex_l44av_result_panel_text_ja/RPL_T0004_JA.png",
+      "sourceSha256": "97878cb874a83231e640b7d82ee6f76d4585b38eb81b02f17a672486ac5069cf",
+      "translationSha256": "17db2970a5edebbca8cc0fabc355b6c3c9b63ac4e756474b76e0bd29f0820dec",
+      "currentTranslation": "点赞！",
+      "suggestion": "",
+      "note": "文字有锯齿"
+    },
+    {
+      "row": 1736,
+      "path": "av/tex_l44av_select_genre/SGR_T2000.png",
+      "sourceSha256": "1288b4909b5debf4f73ab1082cfe1c119cf8a207cd6dd166a8ec9f3968f3c386",
+      "translationSha256": "9aff86fa95db003e75d68762533dd671b2b815fdf21e002e035d386f23477255",
+      "currentTranslation": "第一首想玩哪种曲风？\n点击右下角的 NEXT 即可进入选曲界面。",
+      "suggestion": "",
+      "note": "两行要居中对齐"
+    },
+    {
+      "row": 1737,
+      "path": "av/tex_l44av_select_genre/SGR_T2001.png",
+      "sourceSha256": "363b8761be36fc9bebab7d6e3de4fe8330e1915f19859014c11745a8554b0924",
+      "translationSha256": "d91a15cfd51f0cda70226a89cf08d9c6b48945fe4502d04d9b86b41625e252dd",
+      "currentTranslation": "第二首想玩哪种曲风？\n点击右下角的 NEXT 即可进入选曲界面。",
+      "suggestion": "",
+      "note": "两行要居中对齐"
+    },
+    {
+      "row": 1738,
+      "path": "av/tex_l44av_select_genre/SGR_T2002.png",
+      "sourceSha256": "2f7105809929b3c8c9da0e232896329ed52829d38d3fb1ee1f32456df889b5e2",
+      "translationSha256": "7443c7d0004f7c2503805783408f585c923d6673d05ba45b07bad152c7b1eb43",
+      "currentTranslation": "想玩哪种曲风？\n点击右下角的 NEXT 即可进入选曲界面。",
+      "suggestion": "",
+      "note": "两行要居中对齐"
+    },
+    {
+      "row": 1880,
+      "path": "av/tex_l44av_smc_mm/SMM_PMT_T2200.png",
+      "sourceSha256": "d5ec16e420fd0f9743bec528553ed9ef2f4f5d4c16b29e5eeb3e260fc640cf43",
+      "translationSha256": "bc06567bae936defc5cefe3d9aa3d905fc178b114b112ce1ff9b6727520ad453",
+      "currentTranslation": "日元",
+      "suggestion": "元",
+      "note": ""
+    },
+    {
+      "row": 2132,
+      "path": "av/tex_l44av_smc_mm_hierarchy_ja/SMM_T8871_JA.png",
+      "sourceSha256": "d11d339ef3455392f4a652609cb679d7544cf32062daf4fc32ff1996bb1a110a",
+      "translationSha256": "641110638f9849212bd1c4e6916464bd673a0d55a21ab0982d4b700ac1f677dc",
+      "currentTranslation": "高风险解锁挑战",
+      "suggestion": "高难解锁挑战",
+      "note": ""
+    },
+    {
+      "row": 2186,
+      "path": "av/tex_l44av_smc_mm_text_ja/SMM_T0400_JA.png",
+      "sourceSha256": "562a029b39caf80bb97000e5fa03c58d3e87bc8aceb5a67ec5f41168188c9e50",
+      "translationSha256": "7b83c907a4681894ef2b3677ecd08025e0ec260aa65eb624b5675efaf4dcdf70",
+      "currentTranslation": "LEVEL\n查找",
+      "suggestion": "等级查找",
+      "note": ""
+    },
+    {
+      "row": 2218,
+      "path": "av/tex_l44av_smc_mm_text_ja/SMM_T0519_JA.png",
+      "sourceSha256": "e37a7966edcdf646b603400647dd76338b3020e117a6b82d6fdcb776bf3bf82a",
+      "translationSha256": "dc9eac9e4fa03bd1425d6a211c3b03bc06efb9c066a007c1bba9fd8fd46c403a",
+      "currentTranslation": "社交\n音乐",
+      "suggestion": "",
+      "note": "背景有瑕疵"
+    },
+    {
+      "row": 2222,
+      "path": "av/tex_l44av_smc_mm_text_ja/SMM_T0710_JA.png",
+      "sourceSha256": "f73af0452084f2818f318d6b1292047d172fac54396418dc202bba6b88599059",
+      "translationSha256": "5996fa6615e272ddd825051a191bcd8c5bdb45ac2235f8cfa0a62399146bb6d3",
+      "currentTranslation": "尚未游玩",
+      "suggestion": "",
+      "note": "背景有瑕疵"
+    },
+    {
+      "row": 2239,
+      "path": "av/tex_l44av_smc_mm_text_ja/SMM_T0810_JA.png",
+      "sourceSha256": "4838635c0afe8c9f64eff129b67130beb7ce373737bc5353d1f7ec16439ab73d",
+      "translationSha256": "44705d144c5e9f6d2bff32d9f70fb76e9014aad171178292d18fde4c8b283378",
+      "currentTranslation": "比赛名称",
+      "suggestion": "",
+      "note": "有瑕疵"
+    },
+    {
+      "row": 2240,
+      "path": "av/tex_l44av_smc_mm_text_ja/SMM_T0811_JA.png",
+      "sourceSha256": "4838635c0afe8c9f64eff129b67130beb7ce373737bc5353d1f7ec16439ab73d",
+      "translationSha256": "44705d144c5e9f6d2bff32d9f70fb76e9014aad171178292d18fde4c8b283378",
+      "currentTranslation": "比赛名称",
+      "suggestion": "",
+      "note": "有瑕疵"
+    },
+    {
+      "row": 2241,
+      "path": "av/tex_l44av_smc_mm_text_ja/SMM_T0812_JA.png",
+      "sourceSha256": "4838635c0afe8c9f64eff129b67130beb7ce373737bc5353d1f7ec16439ab73d",
+      "translationSha256": "44705d144c5e9f6d2bff32d9f70fb76e9014aad171178292d18fde4c8b283378",
+      "currentTranslation": "比赛名称",
+      "suggestion": "",
+      "note": "有瑕疵"
+    },
+    {
+      "row": 2242,
+      "path": "av/tex_l44av_smc_mm_text_ja/SMM_T0813_JA.png",
+      "sourceSha256": "4838635c0afe8c9f64eff129b67130beb7ce373737bc5353d1f7ec16439ab73d",
+      "translationSha256": "44705d144c5e9f6d2bff32d9f70fb76e9014aad171178292d18fde4c8b283378",
+      "currentTranslation": "比赛名称",
+      "suggestion": "",
+      "note": "有瑕疵"
+    },
+    {
+      "row": 2243,
+      "path": "av/tex_l44av_smc_mm_text_ja/SMM_T0814_JA.png",
+      "sourceSha256": "4838635c0afe8c9f64eff129b67130beb7ce373737bc5353d1f7ec16439ab73d",
+      "translationSha256": "44705d144c5e9f6d2bff32d9f70fb76e9014aad171178292d18fde4c8b283378",
+      "currentTranslation": "比赛名称",
+      "suggestion": "",
+      "note": "有瑕疵"
+    },
+    {
+      "row": 2246,
+      "path": "av/tex_l44av_smc_mm_text_ja/SMM_T0831_JA.png",
+      "sourceSha256": "8b9efc2b63dc32af67c278e45ddfc75aff85de85d4ed73dc41cd2e30b47cef59",
+      "translationSha256": "9b524185938f82601e9116dbd7da790394ff9347fa6a2c03b80c4e7da6009fa9",
+      "currentTranslation": "游玩次数",
+      "suggestion": "",
+      "note": "翻译不全"
+    },
+    {
+      "row": 2247,
+      "path": "av/tex_l44av_smc_mm_text_ja/SMM_T0832_JA.png",
+      "sourceSha256": "6c02bbcec1180835ad85b35b4d92af952a393b6430f0b4817644d9169d160e5f",
+      "translationSha256": "6012f007c8a66d205d72ea2a1db551fa8fbfc6dec31691ee9e28f80bcbf1d838",
+      "currentTranslation": "下载次数",
+      "suggestion": "",
+      "note": "翻译不全"
+    },
+    {
+      "row": 2248,
+      "path": "av/tex_l44av_smc_mm_text_ja/SMM_T0833_JA.png",
+      "sourceSha256": "db1c995a7f2c72f7c5b8a7d688811ebfe703fa07cb95fc0fcb051a5ddf0af156",
+      "translationSha256": "727812f5dbf855ddf096d4cbfc75a28dfdff34cca7fc342eefd294d777f72595",
+      "currentTranslation": "点赞！",
+      "suggestion": "",
+      "note": "翻译不全"
+    },
+    {
+      "row": 2348,
+      "path": "av/tex_l44av_smc_mm_text_ja/SMM_T3012_JA.png",
+      "sourceSha256": "dddea8a0b15cf43341b4e5599aae91b87169362c0c7081ad880ec440cc5c60ef",
+      "translationSha256": "6bce270c3a25f82be434c7b01725dc79cc8cedff278642a3811166b175ad0a27",
+      "currentTranslation": "切换\n游戏背景。",
+      "suggestion": "",
+      "note": "两行文字要居中对齐"
+    },
+    {
+      "row": 2444,
+      "path": "av/tex_l44av_smc_sm/SSM_CTGL_DTL_TUTORIAL.png",
+      "sourceSha256": "5aa28989d883ece411a150df16ef6e5afa502865688e15d36e47eef2a1409b1a",
+      "translationSha256": "068e32276eee7bab350dc19d1b68bf505002bceb9a4c5b0169ac3c7383cec362",
+      "currentTranslation": "长按分类按键与通关标记\n长按右上角带有标记的分类按键，即可查看该分类中已通关的谱面数量。\n标记颜色随该分类下所有谱面的通关状态而变化。\n点击 NEXT 按键关闭说明",
+      "suggestion": "",
+      "note": "长按 右上角带有标记的分类按键，即可查看该分类中已通关的谱面数量。\n再往右边一些"
+    },
+    {
+      "row": 2529,
+      "path": "av/tex_l44av_smc_sm/SSM_RT.png",
+      "sourceSha256": "cfb7f885afae55f058af74c02254ad1ddea4556aca0d58be54cf03b97b528878",
+      "translationSha256": "b20651bd3f0701fbc9d141968ddcb7049954e937a94d5be418bfa15bfdd38f1d",
+      "currentTranslation": "最佳分数\n对手",
+      "suggestion": "",
+      "note": "两行文字靠左对齐"
+    },
+    {
+      "row": 2688,
+      "path": "av/tex_l44av_stamp/STM_TITLE_POS.png",
+      "sourceSha256": "5f9a07e81ccc218f27cc86dd026fc5d9510532e317458ab340ca268280a79bbb",
+      "translationSha256": "ab787ed97f06b26c275b0f47f2160fd77fba1f29de6e3cdabdd5d8c8a3dd086b",
+      "currentTranslation": "点亮★就能获得物品♪",
+      "suggestion": "",
+      "note": "光晕缺失"
+    },
+    {
+      "row": 2700,
+      "path": "av/tex_l44av_total_result/TRS_T1003.png",
+      "sourceSha256": "90e1009171be3e33212b0c7cb8ce082d9887d85b61f06a5916730502d5a18cf4",
+      "translationSha256": "b7ae6c66cb5be1ca2e4a5cbb28c08fb22fb8a26df1722b80ddc7f2af2b05caee",
+      "currentTranslation": "可以参加\n游戏内活动。",
+      "suggestion": "",
+      "note": "多了条横线"
+    },
+    {
+      "row": 2812,
+      "path": "av/tex_l44av_warning/WNG_A_2017.png",
+      "sourceSha256": "488d79cbde05b5c5eb26bd9cb1790f1e87e81de92d9e8d9b90e810063459fec4",
+      "translationSha256": "7747e24eb53e3fad52e07694760421fb85df4568bbdabc5dde05d4922b9d09b6",
+      "currentTranslation": "警告\n本游戏仅限在澳大利亚、新西兰及亚洲地区\n（日本、中国大陆和韩国除外）销售和使用。\n本游戏包含的全部作品（包括角色美术作品和音乐）、\n商标及其他财产的相关权利归各自的权利人所有。\n严禁在上述地区以外使用本游戏。",
+      "suggestion": "",
+      "note": "这里添加一下繁水屋信息和汉化说明还有汉化者的联系方式"
+    },
+    {
+      "row": 2814,
+      "path": "av/tex_l44av_warning/WNG_J_2017.png",
+      "sourceSha256": "07e9345b89899e007b8d07f34974cdd2fdc46cf4fd06c0230c2da68f1c9cac8b",
+      "translationSha256": "0706e30dd8721663fbaea0c617cd0e13e2de8cff53dfc00c06f20c0a8a5a001c",
+      "currentTranslation": "警告\n本游戏仅限在日本销售和使用。\n本游戏包含的全部作品（包括角色美术作品和音乐）、\n商标及其他财产的相关权利归各自的权利人所有。\n严禁在上述地区以外使用本游戏。",
+      "suggestion": "",
+      "note": "这里添加一下繁水屋信息和汉化说明还有汉化者的联系方式"
+    },
+    {
+      "row": 2815,
+      "path": "av/tex_l44av_warning/WNG_K_2017.png",
+      "sourceSha256": "a52d84656b07fbb5c1a0b2e4cdf4fb6ee497fc293680bd7e8fc49d5dc4d6d17b",
+      "translationSha256": "6429da93024c923cb7271d31c36420ca09728a6aa079aab136a456603ee54ac8",
+      "currentTranslation": "警告\n本游戏仅限在韩国销售和使用。\n本游戏包含的全部作品（包括角色美术作品和音乐）、\n商标及其他财产的相关权利归各自的权利人所有。\n严禁在上述地区以外使用本游戏。",
+      "suggestion": "",
+      "note": "这里添加一下繁水屋信息和汉化说明还有汉化者的联系方式"
+    },
+    {
+      "row": 3081,
+      "path": "avby/tex_l44avby_card_entry/ETY_PMT_T2200.png",
+      "sourceSha256": "0aff108f2c39a9bc5a743c7e816c207f88fdb349976cbeae091c54dee0b20f49",
+      "translationSha256": "bc06567bae936defc5cefe3d9aa3d905fc178b114b112ce1ff9b6727520ad453",
+      "currentTranslation": "日元",
+      "suggestion": "元",
+      "note": ""
+    },
+    {
+      "row": 3254,
+      "path": "avby/tex_l44avby_card_entry_text_as/ETY_T5013_AS.png",
+      "sourceSha256": "6544fcb65ce58b1252422a7e830ef9bbf0b4b958c44f7eee3ed67b90fc6073ce",
+      "translationSha256": "e0fdee69485b0c0fc2a40e77b8f7fb258214e665172e57be56bcee64cb0b5b19",
+      "currentTranslation": "换手机前请记下！",
+      "suggestion": "",
+      "note": "图片内容确实"
+    },
+    {
+      "row": 3277,
+      "path": "avby/tex_l44avby_card_entry_text_as/ETY_T7528_AS.png",
+      "sourceSha256": "35a53533d26a1434119b8bef9de1f0844888be24d31cd5d520d80abe57516ef5",
+      "translationSha256": "10f995b1a545799c3fc38e65a5df197b174ffba7783fac1b9704f9d250fdfb89",
+      "currentTranslation": "使用 PASELI\n更容易积攒\njbox 点数！",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 3305,
+      "path": "avby/tex_l44avby_card_entry_text_ja/ETY_T1002_JA.png",
+      "sourceSha256": "11981019dcc7a2810fd578508fae75e5bd667e9ed6dd86dbe1d2391f888acab7",
+      "translationSha256": "8b0c9db1c90d806c8576e408601e9f1c2dcaf4fcb24c52027f9fe60c783b0fdd",
+      "currentTranslation": "请将 e-amusement pass\n靠近读卡区。",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 3306,
+      "path": "avby/tex_l44avby_card_entry_text_ja/ETY_T1003_JA.png",
+      "sourceSha256": "bd886ae587775d2570b7994192199029d6b9540af126ffb75f2928176952e364",
+      "translationSha256": "be568156fac11e8ec3bc8fccba3295955f59f23724247322413f76f7c3319714",
+      "currentTranslation": "不使用 e-amusement pass\n直接游玩。",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 3352,
+      "path": "avby/tex_l44avby_card_entry_text_ja/ETY_T5013_JA.png",
+      "sourceSha256": "6544fcb65ce58b1252422a7e830ef9bbf0b4b958c44f7eee3ed67b90fc6073ce",
+      "translationSha256": "e0fdee69485b0c0fc2a40e77b8f7fb258214e665172e57be56bcee64cb0b5b19",
+      "currentTranslation": "换手机前请记下！",
+      "suggestion": "",
+      "note": "图片内容确实"
+    },
+    {
+      "row": 3375,
+      "path": "avby/tex_l44avby_card_entry_text_ja/ETY_T7528_JA.png",
+      "sourceSha256": "35a53533d26a1434119b8bef9de1f0844888be24d31cd5d520d80abe57516ef5",
+      "translationSha256": "10f995b1a545799c3fc38e65a5df197b174ffba7783fac1b9704f9d250fdfb89",
+      "currentTranslation": "使用 PASELI\n更容易积攒\njbox 点数！",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 3467,
+      "path": "avby/tex_l44avby_demo/DMO_T7100_JA.png",
+      "sourceSha256": "0f2451be3e6db67c892ca275f1dec09a6050b3ac0a702e6cc6db404df62c7a56",
+      "translationSha256": "01e9764401c955e3d3cc458cd097a1b80406c1294365916c5ee9af7f0ad5ecc1",
+      "currentTranslation": "正在开放的\n限时 jbox",
+      "suggestion": "",
+      "note": "光晕错误"
+    },
+    {
+      "row": 3470,
+      "path": "avby/tex_l44avby_demo/DMO_T8100_JA.png",
+      "sourceSha256": "d6b258e768cd280dd3c33ac79bcc6acf18383adf992edd2b0060e1d24b90618f",
+      "translationSha256": "4f8b7b69afaf1de4bb19ff5b12f259a77ac40fe3ec8104edf7b5a6bd7978eb0a",
+      "currentTranslation": "本店设有\nPASELI 充值机。",
+      "suggestion": "",
+      "note": "图片错误"
+    },
+    {
+      "row": 3580,
+      "path": "avby/tex_l44avby_street/SRT_SELECT_TEXT0.png",
+      "sourceSha256": "8041186b770876d66aa05b9bcbd7d552ddc2e45f2ff5e4240b819ac3272fb745",
+      "translationSha256": "bcc58b4a7af548e98dae08b90c787962ab9d8813aeb6ed04b73d8d946340fe4f",
+      "currentTranslation": "想去哪条街散步？\n请在下方屏幕选择，然后点击 NEXT 按键。",
+      "suggestion": "",
+      "note": "背景有瑕疵"
+    }
+  ]
+}

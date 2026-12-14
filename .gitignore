@@ -27,3 +27,6 @@ _keys/
 .venv/
 node_modules/
 /batch03/data.json
+
+# 本地批阅记录（含反馈联系方式）
+/jubeat-feedback-*.csv
