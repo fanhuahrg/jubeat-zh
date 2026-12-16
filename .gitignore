@@ -30,3 +30,6 @@ node_modules/
 
 # 本地批阅记录（含反馈联系方式）
 /jubeat-feedback-*.csv
+
+# 本机整理目录与私有路径
+/本地资料索引/
