@@ -91,3 +91,25 @@ python -X utf8 unified/package5.py
 python -X utf8 unified/verify5.py
 python -X utf8 unified/review/build.py
 ```
+## 贡献者
+
+感谢以下成员为 jubeat 简体中文汉化项目做出的贡献。
+
+<table>
+  <tr>
+    <td align="center" width="130">
+      <a href="https://github.com/fanhuahrg">
+        <img src="https://github.com/fanhuahrg.png" width="80"><br>
+        <b>fanhuahrg</b>
+      </a><br>
+      项目维护 · 汉化制作
+    </td>
+    <td align="center" width="130">
+      <a href="https://github.com/harris-114">
+        <img src="https://github.com/harris-114.png" width="80"><br>
+        <b>Harris</b>
+      </a><br>
+      译者
+    </td>
+  </tr>
+</table>
